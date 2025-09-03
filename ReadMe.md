@@ -1,1 +1,1 @@
-Reserch agent for people
+Research agent for people
